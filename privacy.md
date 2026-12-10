@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Dog Due Privacy Policy
 
-Last updated 3 December 2026
+Last updated 11 December 2026
 
 Dog Due is an iPhone and Apple Watch app that shows when your dog is next due to pee, and lets
 everyone in your household log it. This policy says what we collect, why, who helps us handle it,
@@ -90,6 +90,14 @@ and nothing else:
 - **What you did with an alert:** Done, Not yet or Snooze.
 - **When Dog Due asked for an App Store rating:** whether it was the first or second ask, and which
   day of logging set it off (for example the 3rd). Apple doesn't tell us whether you rated.
+- **When Dog Due held back a rating ask:** whether it was the first or second ask, and why: recent
+  alerts that came well after the pee, a plan that ended, or the app being offline.
+- **When a Premium screen opens, and when you buy:** which screen or feature opened it, and the plan
+  you bought.
+- **Which setup screens you saw and finished:** a fixed name for each screen, such as "preview" or
+  "offer".
+- **Your three setup answers:** who helps with your dog (for example "partner" or "just me"), what
+  worries you most and what your day is like, each as one of the fixed choices on screen.
 
 No signal carries a dog's name, a member's name, or anything you typed. TelemetryDeck's software
 also adds technical details to each signal, such as app version, iOS version, device model,
