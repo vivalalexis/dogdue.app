@@ -118,6 +118,22 @@ p { margin: 0; text-wrap: pretty; }
 .note a { color: var(--turq); text-underline-offset: 3px; border-radius: 4px; }
 @media (hover: hover) and (pointer: fine) { .note a:hover { text-decoration-thickness: 2px; } }
 
+/* ---------- Privacy and Support: long Markdown text (_layouts/default.html) ---------- */
+.doc { padding-top: var(--space-2xl); padding-bottom: var(--space-3xl); }
+.doc h1 { margin: 0 0 var(--space-lg); font-weight: 900; letter-spacing: -0.02em; font-size: clamp(36px, 8vw, 56px); line-height: 1.05; text-wrap: balance; }
+.doc h2 { margin: var(--space-2xl) 0 var(--space-sm); font-size: 24px; font-weight: 900; line-height: 1.25; }
+.doc h3 { margin: var(--space-xl) 0 var(--space-sm); font-size: 19px; font-weight: 900; line-height: 1.35; }
+.doc p, .doc ul, .doc ol, .doc table { margin: 0 0 var(--space-md); }
+.doc p, .doc li { max-width: 68ch; color: var(--text-2); }
+.doc strong { color: var(--white); }
+.doc ul, .doc ol { padding-left: 1.25em; }
+.doc li + li { margin-top: 6px; }
+.doc a { color: var(--turq); text-underline-offset: 3px; }
+.doc table { border-collapse: collapse; display: block; overflow-x: auto; font-size: 15px; color: var(--text-2); }
+.doc th, .doc td { border-bottom: 1px solid var(--card); padding: 10px var(--space-md) 10px 0; text-align: left; vertical-align: top; }
+.doc th { color: var(--white); }
+.doc hr { border: 0; border-top: 1px solid var(--card); margin: var(--space-2xl) 0; }
+
 /* ---------- footer ---------- */
 footer { padding: 0 0 calc(var(--space-2xl) + env(safe-area-inset-bottom)); color: var(--text-2); font-size: 16px; }
 footer .wrap > div { padding-top: var(--space-xl); border-top: 1px solid var(--card); }

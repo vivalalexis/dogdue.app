@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dogdue.app/</loc></url>
-  <url><loc>https://dogdue.app/questions/</loc></url>
-  <url><loc>https://dogdue.app/about/</loc></url>
-  <url><loc>https://dogdue.app/privacy</loc></url>
-  <url><loc>https://dogdue.app/support</loc></url>
+  <url><loc>https://dogdue.app/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dogdue.app/questions/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dogdue.app/about/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dogdue.app/privacy</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://dogdue.app/support</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>

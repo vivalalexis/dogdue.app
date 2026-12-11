@@ -1,5 +1,6 @@
 ---
 title: Privacy Policy
+description: What Dog Due collects, why, who helps handle it, how long it's kept, and how to delete your account.
 ---
 
 # Dog Due Privacy Policy

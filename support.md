@@ -1,5 +1,6 @@
 ---
 title: Support
+description: How to reach Dog Due, and answers on logging, alerts, widgets, Apple Watch, Premium and restoring a purchase.
 ---
 
 # Dog Due Support
