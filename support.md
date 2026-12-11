@@ -36,7 +36,8 @@ someone needs Premium.
 
 **Can two of us log for the same dog on different phones?**
 Yes. Logs sync between everyone in the household, and each log shows who made it. If two people
-log the same trip within 3 minutes, Dog Due counts it once.
+log the same trip less than 3 minutes apart, the countdown counts them as one trip, and History
+keeps both logs.
 
 **Does it work without a connection?**
 Yes. Logs are saved on your iPhone and sync when you're back online. Widgets never use the
