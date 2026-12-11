@@ -1,0 +1,72 @@
+/* Dog Due site: what only the Apple Watch page uses. Loads after site.css and home.css, whose
+   app surfaces (.dd, .dd-watch, .dd-ring, .awatch) it reuses. Sizes are the Watch's points as CSS px
+   (WatchFaces/WatchMetric.swift, 46 mm). */
+
+/* ---------- layout: text and a drawn Watch per row, phone first ---------- */
+.aw-hero { padding: var(--space-lg) 0 var(--space-3xl); }
+.aw-row { padding: var(--space-3xl) 0; border-top: 1px solid var(--card); }
+.aw-last { padding-bottom: var(--space-4xl); }
+.aw-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); align-items: center; }
+.aw h1 { text-wrap: balance; }
+.aw-text .lede { margin-top: var(--space-md); max-width: 44ch; }
+.aw-fig { display: flex; justify-content: center; gap: var(--space-lg); padding: 56px 0; } /* room for the bands */
+.aw-pair .awatch { zoom: 0.66; } /* two Watches side by side on a 375 px phone */
+
+/* ---------- watch face: the round and the rectangular complication ---------- */
+.aw-face {
+  position: relative; width: 208px; height: 248px; padding: 18px 12px;
+  border-radius: 40px; background: #000; overflow: hidden;
+}
+.aw-face-top { display: flex; align-items: flex-start; justify-content: space-between; }
+.aw-face-time { font: 600 50px/0.9 -apple-system, "SF Pro Rounded", "SF Pro Display", system-ui, sans-serif; letter-spacing: -0.02em; color: var(--white); }
+.aw-ring-sm { width: 50px; height: 50px; margin: 0; flex: 0 0 50px; }
+.aw-ring-sm span { width: 42px; height: 42px; border-width: 3px; }
+.aw-rect { position: absolute; left: 12px; right: 12px; bottom: 22px; display: flex; gap: 8px; align-items: center; text-align: left; }
+.aw-rect-label { font-size: 12px; font-weight: 800; line-height: 1.2; }
+.aw-rect-big { font-size: 20px; font-weight: 900; line-height: 1.1; color: var(--turq); }
+
+/* ---------- Watch app screens ---------- */
+.aw-top { font-size: 13px; font-weight: 800; color: rgba(255, 255, 255, 0.85); }
+/* Potty: Pee, Poop or Both, then Accident and Log */
+.aw-squares { display: flex; gap: 6px; margin-top: 8px; }
+.aw-sq {
+  position: relative; flex: 1; height: 108px; padding: 8px; border-radius: 16px; border: 2px solid var(--turq);
+  display: flex; align-items: flex-end; font-size: 13px; font-weight: 900; color: var(--turq);
+}
+.aw-sq::after { content: ""; position: absolute; right: 6px; top: 6px; width: 14px; height: 14px; border-radius: 50%; border: 2px solid currentColor; }
+.aw-sq--on { background: var(--turq); color: var(--wine); }
+.aw-sq--on::after { background: var(--wine); box-shadow: inset 0 0 0 3px var(--turq); }
+.aw-potty-row { position: absolute; left: 8px; right: 8px; bottom: 8px; display: flex; align-items: center; gap: 6px; }
+.aw-acc { font-size: 14px; font-weight: 800; }
+.aw-switch { position: relative; width: 38px; height: 22px; border-radius: 11px; background: #2C2C2E; }
+.aw-switch::after { content: ""; position: absolute; left: 2px; top: 2px; width: 18px; height: 18px; border-radius: 50%; background: var(--white); }
+.aw-log {
+  margin-left: auto; width: 76px; height: 44px; border-radius: 22px; background: var(--white); color: var(--wine);
+  display: grid; place-items: center; font-size: 15px; font-weight: 900;
+}
+/* The confirmation */
+.aw-logged-title { margin-top: 4px; font-size: 28px; font-weight: 900; color: var(--turq); line-height: 1.1; }
+.aw-logged-pose { width: 96px; height: 96px; margin: 0 auto; object-fit: contain; }
+/* On a walk: the photo without a ring, Potty and Food, then End walk */
+.aw-walk-photo { display: block; width: 74px; height: 74px; margin: 4px auto 2px; border-radius: 50%; overflow: hidden; background: var(--wine); }
+.aw-walk-photo img { width: 100%; height: 130%; object-fit: cover; object-position: 50% 8%; }
+.aw-walk .dd-big { font-size: 17px; }
+.aw-walk-pills { position: absolute; left: 8px; right: 8px; bottom: 8px; display: grid; gap: 6px; }
+.aw-walk .dd-pills { position: static; }
+
+/* ---------- wider ---------- */
+@media (min-width: 640px) {
+  .aw-pair .awatch { zoom: 0.86; }
+}
+@media (min-width: 900px) {
+  .aw-hero { padding: var(--space-3xl) 0 var(--space-4xl); }
+  .aw-row { padding: var(--space-4xl) 0; }
+  .aw-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-4xl); }
+  .aw-flip .aw-fig { order: -1; } /* the picture goes left on every other row */
+  .aw-pair .awatch { zoom: 0.8; }
+  .aw-hero .awatch, .aw-flip .awatch { zoom: 1.2; } /* one Watch in its half: drawn larger */
+}
+@media (min-width: 1100px) {
+  .aw-pair .awatch { zoom: 1; }
+}
+.aw-nw { white-space: nowrap; } /* "Wi-Fi" never breaks at its hyphen */

@@ -1,0 +1,24 @@
+# Dog Due
+
+> Dog Due is a potty countdown for iPhone and Apple Watch. It shows when a dog's next pee window opens, like 10:50 to 11:20 pm, on the Lock Screen, Home Screen widgets and Apple Watch, and logs a pee, poop, accident, meal or walk in one to three taps. The free version covers one dog and one person, with the widgets, the Apple Watch app and the health record included. Sharing the dog with a household is part of Premium. Needs iOS 26 or later; the Apple Watch app needs watchOS 26 or later. Not available in the EU or EEA.
+
+Dog Due is not a dog pregnancy or due date calculator: what's due is the dog's next potty break. It doesn't give veterinary advice; health reminders follow the dates the owner or their vet sets.
+
+## Pages
+
+- [Home](https://dogdue.app/): what the app does, with the Lock Screen, Home Screen and Apple Watch views
+- [Questions](https://dogdue.app/questions/): what Dog Due is, what's free, adult dogs, sharing with Premium, Apple Watch, your data and where to get it
+- [Puppy potty schedule](https://dogdue.app/puppy-potty-schedule/): how often to take a puppy out by age, how long a puppy can hold pee, and adult and senior dogs, with every range sourced
+- [Apple Watch](https://dogdue.app/apple-watch/): the potty countdown on the watch face and logging from the wrist
+- [Household](https://dogdue.app/household/): with Premium, everyone in the house sees the same countdown and who logged what
+- [About](https://dogdue.app/about/): who made it and why
+- [Support](https://dogdue.app/support): logging, alerts, widgets, Apple Watch, Premium and the trial, restoring a purchase, deleting an account
+- [Privacy Policy](https://dogdue.app/privacy): what is collected, where it is stored, how to delete an account
+
+## App Store
+
+- [Dog Due: Puppy Potty Tracker](https://apps.apple.com/app/apple-store/id6829145976): free to download, with in-app purchases
+
+## Optional
+
+- [Sitemap](https://dogdue.app/sitemap.xml)

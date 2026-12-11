@@ -1,0 +1,92 @@
+/* Puppy potty schedule: what only this page uses. Loaded after site.css. */
+
+/* ---------- the article ---------- */
+.guide .content { max-width: 46rem; }
+.guide .content p, .guide .content li { max-width: 68ch; color: var(--text-2); }
+.guide .content p + p { margin-top: var(--space-md); }
+.guide .content a { color: var(--turq); text-underline-offset: 3px; border-radius: 4px; }
+.updated { font-size: 15px; margin-bottom: var(--space-md); }
+.guide .content .answer { font-size: 19px; color: var(--white); }
+.guide h2 { margin: var(--space-3xl) 0 var(--space-md); font-size: clamp(26px, 6vw, 34px); font-weight: 900; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
+.guide h3 { margin: var(--space-xl) 0 var(--space-sm); font-size: 21px; font-weight: 900; line-height: 1.3; }
+.guide ul { margin: var(--space-md) 0; padding-left: 1.25em; }
+.guide li + li { margin-top: 8px; }
+.guide li::marker { color: var(--turq); }
+.note { font-size: 15px; margin-top: var(--space-sm); }
+[id] { scroll-margin-top: 24px; }
+
+/* ---------- the age table: a table on wide screens, one card per age on phones ---------- */
+.ages { width: 100%; margin-top: var(--space-xl); border-collapse: separate; border-spacing: 0; font-size: 16px; line-height: 1.45; }
+.ages caption { caption-side: top; text-align: left; padding-bottom: var(--space-sm); font-size: 15px; color: var(--text-2); }
+.ages th, .ages td { padding: 12px 14px; text-align: left; vertical-align: top; }
+.ages thead th { background: var(--card); color: var(--white); font-weight: 900; }
+.ages thead th:first-child { border-top-left-radius: 16px; }
+.ages thead th:last-child { border-top-right-radius: 16px; }
+.ages tbody th { color: var(--turq); font-weight: 900; }
+.ages tbody td { color: var(--text-2); }
+.ages tbody tr + tr > * { border-top: 1px solid var(--card); }
+.ages tbody tr:last-child > * { border-bottom: 1px solid var(--card); }
+
+@media (max-width: 719px) {
+  .ages, .ages caption, .ages tbody, .ages tr, .ages th, .ages td { display: block; }
+  .ages thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .ages tbody tr { padding: 16px; border-radius: 20px; background: var(--card); }
+  .ages tbody tr + tr { margin-top: 12px; }
+  .ages tbody tr > * { border: 0 !important; padding: 0; }
+  .ages tbody th { font-size: 19px; margin-bottom: 8px; }
+  .ages tbody td + td { margin-top: 8px; }
+  .ages tbody td::before { content: attr(data-label); display: block; font-size: 14px; color: var(--white); font-weight: 900; }
+}
+
+/* ---------- Where Dog Due fits: text, the badge and the drawn medium widget on turquoise ---------- */
+.fit { display: grid; gap: var(--space-xl); padding: var(--space-lg); border-radius: 28px; background: var(--turq); color: var(--wine); }
+.guide .fit-text p { color: var(--text-2-light); }
+.fit-text p + p { margin-top: var(--space-md); }
+.guide .fit-text .for { color: var(--wine); font-weight: 900; }
+.fit .get { margin-top: var(--space-lg); }
+.fit .badge:focus-visible { outline-color: var(--wine); }
+.fit-pic { justify-self: start; order: -1; }
+
+/* shortcut: the medium widget's rules are copied from home.css; move them into site.css if a third page draws a surface */
+.dd, .dd * { box-sizing: border-box; margin: 0; padding: 0; }
+.dd { font-family: "Nunito", system-ui, sans-serif; zoom: var(--dd-scale, 1); text-align: left; color: var(--white); line-height: 1.15; }
+.dd img { display: block; }
+.dd-name  { font-size: 11px; font-weight: 800; color: var(--text-2); }
+.dd-label { font-size: 13px; font-weight: 800; }
+.dd-big   { font-weight: 900; color: var(--turq); line-height: 1; }
+.dd-detail{ font-size: 13px; font-weight: 800; }
+.dd-pill { display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 14px; border-radius: 999px; font-size: 13px; font-weight: 900; background: rgba(255, 255, 255, 0.14); color: var(--white); }
+.dd-pill--main { background: var(--turq); color: var(--wine); }
+.dd-medium { position: relative; width: 338px; height: 158px; padding: 16px; border-radius: 24px; background: var(--wine); overflow: hidden; }
+.dd-medium .dd-big { font-size: 34px; margin-top: 2px; }
+.dd-medium .dd-detail { margin-top: 3px; }
+.dd-medium .dd-pose { position: absolute; right: 22px; top: 14px; width: 100px; height: 118px; object-fit: contain; }
+.dd-medium .dd-pills { position: absolute; left: 12px; bottom: 12px; display: flex; gap: 8px; }
+@media (max-width: 400px) { .fit-pic .dd-medium { --dd-scale: 0.86; } }
+
+/* ---------- sources ---------- */
+.guide .sources li { font-size: 16px; }
+
+@media (min-width: 900px) {
+  .fit { padding: var(--space-xl); }
+  .ages thead th:nth-child(1) { width: 19%; }
+  .ages thead th:nth-child(2) { width: 33%; }
+  .ages thead th:nth-child(3) { width: 19%; }
+}
+
+/* ---------- wide screens: the table across the page, puppies on the left, adults and Dog Due on the right ---------- */
+@media (min-width: 1100px) {
+  .guide .page-in { grid-template-columns: minmax(0, 1fr) 200px; }
+  .guide .content { grid-column: 1 / -1; max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-3xl); align-items: start; }
+  .guide .content > * { grid-column: 1 / -1; }
+  .guide .content > .col-puppy { grid-column: 1; }
+  .guide .content > .col-more { grid-column: 2; }
+  .intro { max-width: 60rem; }
+  .guide .content .answer { font-size: 21px; max-width: 60ch; }
+  .guide .col > h2:first-child { margin-top: var(--space-3xl); }
+  .ages { font-size: 17px; }
+  .ages th, .ages td { padding: 14px 18px; }
+  .fit { padding: var(--space-xl); }
+  .guide .sources { columns: 2; column-gap: var(--space-3xl); }
+  .guide .sources li { break-inside: avoid; }
+}
